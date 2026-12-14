@@ -55,11 +55,3 @@
     + Owner
     + ![Screenshot 2024-11-30 173240](https://github.com/user-attachments/assets/e56c0606-f607-46cc-8fc2-b847dd199228)
 -----
-
-  -----------🔰 Social Medias 🔰-----------
-
-   🔴[Instagram](https://www.instagram.com/itz._ahoura?igsh=MWZjenJ1eWV6ams5aA==)
-   🔷[Telegram](https://t.me/ImAhOuRa122)
-   🔵[Discord](https://discord.com/users/772906839326195738/)
-   🐈‍⬛[Github](https://github.com/AhouraGh)
-   🌐[Website](https://ahouraghaznavi.ir)
